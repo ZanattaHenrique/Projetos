@@ -1,0 +1,1 @@
+Abra 00_ABRIR_Central_CPP_V3.html no navegador. A central funciona sem dependências externas e não é compilador. PDF e material original preservados. 61 novos programas compilados e testados com C++17. Use se permitido pelo professor.

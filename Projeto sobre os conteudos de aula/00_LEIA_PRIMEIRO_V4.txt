@@ -1,0 +1,1 @@
+Abra 00_ABRIR_Central_CPP_V4.html no Chrome, Edge ou Safari recente. Estudar por estrutura → escolha Vector, List STL, Queue, Stack ou Lista UPF. A V4 preserva os arquivos anteriores e acrescenta explicações assistidas linha por linha e 5 programas. A busca funciona localmente por palavras. Não é compilador. O PDF anterior continua como material complementar, não foi atualizado.

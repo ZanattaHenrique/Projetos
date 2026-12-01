@@ -1,0 +1,368 @@
+[
+  [
+    "receita_01",
+    "Percorrer vector — ordem normal",
+    "PASS",
+    "30 10 20"
+  ],
+  [
+    "receita_02",
+    "Percorrer vector — ordem reversa",
+    "PASS",
+    "20 10 30"
+  ],
+  [
+    "receita_03",
+    "Percorrer vector — range for",
+    "PASS",
+    "30 10 20"
+  ],
+  [
+    "receita_04",
+    "Somar e calcular média de vector",
+    "PASS",
+    "Soma: 60\n20.00"
+  ],
+  [
+    "receita_05",
+    "Buscar valor e impedir repetidos em vector",
+    "PASS",
+    "Ja existe"
+  ],
+  [
+    "receita_06",
+    "Máximo e mínimo de vector",
+    "PASS",
+    "30 10"
+  ],
+  [
+    "receita_07",
+    "Remover durante o percurso de vector",
+    "PASS",
+    "10"
+  ],
+  [
+    "receita_08",
+    "Percorrer lista — ordem normal",
+    "PASS",
+    "30 10 20"
+  ],
+  [
+    "receita_09",
+    "Percorrer lista — ordem reversa",
+    "PASS",
+    "20 10 30"
+  ],
+  [
+    "receita_10",
+    "Percorrer lista — range for",
+    "PASS",
+    "30 10 20"
+  ],
+  [
+    "receita_11",
+    "Somar e calcular média de lista",
+    "PASS",
+    "Soma: 60\n20.00"
+  ],
+  [
+    "receita_12",
+    "Buscar valor e impedir repetidos em lista",
+    "PASS",
+    "Ja existe"
+  ],
+  [
+    "receita_13",
+    "Máximo e mínimo de lista",
+    "PASS",
+    "30 10"
+  ],
+  [
+    "receita_14",
+    "Remover durante o percurso de lista",
+    "PASS",
+    "10"
+  ],
+  [
+    "receita_15",
+    "Percorrer fila — preservar original",
+    "PASS",
+    "10 20 30 \n3"
+  ],
+  [
+    "receita_16",
+    "Percorrer fila — consumir original",
+    "PASS",
+    "10 20 30 \n0"
+  ],
+  [
+    "receita_17",
+    "Soma e média de fila",
+    "PASS",
+    "Soma: 60\n20.00"
+  ],
+  [
+    "receita_18",
+    "Guardar e remover fila",
+    "PASS",
+    "10 2"
+  ],
+  [
+    "receita_19",
+    "Consultar tamanho e vazio de fila",
+    "PASS",
+    "3\nfalse"
+  ],
+  [
+    "receita_20",
+    "Percorrer pilha — preservar original",
+    "PASS",
+    "30 20 10 \n3"
+  ],
+  [
+    "receita_21",
+    "Percorrer pilha — consumir original",
+    "PASS",
+    "30 20 10 \n0"
+  ],
+  [
+    "receita_22",
+    "Soma e média de pilha",
+    "PASS",
+    "Soma: 60\n20.00"
+  ],
+  [
+    "receita_23",
+    "Guardar e remover pilha",
+    "PASS",
+    "30 2"
+  ],
+  [
+    "receita_24",
+    "Consultar tamanho e vazio de pilha",
+    "PASS",
+    "3\nfalse"
+  ],
+  [
+    "receita_25",
+    "Inserir no início — list.push_front",
+    "PASS",
+    "50 30 10 20 10"
+  ],
+  [
+    "receita_26",
+    "Inserir no final — list.push_back",
+    "PASS",
+    "30 10 20 10 50"
+  ],
+  [
+    "receita_27",
+    "Remover primeiro — list.pop_front",
+    "PASS",
+    "10 20 10"
+  ],
+  [
+    "receita_28",
+    "Remover último — list.pop_back",
+    "PASS",
+    "30 10 20"
+  ],
+  [
+    "receita_29",
+    "Remover pelo valor — list.remove",
+    "PASS",
+    "30 20"
+  ],
+  [
+    "receita_30",
+    "Ordenar lista crescente — list.sort",
+    "PASS",
+    "10 10 20 30"
+  ],
+  [
+    "receita_31",
+    "Ordenar lista decrescente — list.sort",
+    "PASS",
+    "30 20 10 10"
+  ],
+  [
+    "receita_32",
+    "Inverter lista — list.reverse",
+    "PASS",
+    "10 20 10 30"
+  ],
+  [
+    "receita_33",
+    "Quantidade e vazio — list.size / empty",
+    "PASS",
+    "4\n0"
+  ],
+  [
+    "receita_34",
+    "Primeiro e último — list.front / back",
+    "PASS",
+    "30 10"
+  ],
+  [
+    "receita_35",
+    "Inserir antes de um valor — list.insert",
+    "PASS",
+    "30 10 99 20 10"
+  ],
+  [
+    "receita_36",
+    "Inserir depois de um valor — list.insert",
+    "PASS",
+    "30 10 20 99 10"
+  ],
+  [
+    "receita_37",
+    "Remover primeira ocorrência — list.erase",
+    "PASS",
+    "30 20 10"
+  ],
+  [
+    "receita_38",
+    "Remover por condição — list.remove_if",
+    "PASS",
+    "10 10"
+  ],
+  [
+    "receita_39",
+    "Acessar posição — list com iterador",
+    "PASS",
+    "20"
+  ],
+  [
+    "receita_40",
+    "Percorrer vector — por índice",
+    "PASS",
+    "30 10 20"
+  ],
+  [
+    "receita_41",
+    "Ordenar double sem perder decimais",
+    "PASS",
+    "8.90 8.10 7.50"
+  ],
+  [
+    "receita_42",
+    "Receber exatamente N números",
+    "PASS",
+    "10 20 30"
+  ],
+  [
+    "receita_43",
+    "Ler até zero ou negativo",
+    "PASS",
+    "10 20"
+  ],
+  [
+    "receita_44",
+    "Ler notas válidas — zero também conta",
+    "PASS",
+    "3"
+  ],
+  [
+    "receita_45",
+    "Interpretar comandos e argumentos",
+    "PASS",
+    "10\n20"
+  ],
+  [
+    "receita_46",
+    "Contar e mostrar — size ou contador",
+    "PASS",
+    "2 1"
+  ],
+  [
+    "receita_47",
+    "Percentual de aprovação sem divisão inteira",
+    "PASS",
+    "60.00%"
+  ],
+  [
+    "receita_48",
+    "PRINT só o topo versus PRINT toda a pilha",
+    "PASS",
+    "30\n30 20 10"
+  ],
+  [
+    "receita_49",
+    "Validador de parênteses — programa completo",
+    "PASS",
+    "Valida"
+  ],
+  [
+    "receita_50",
+    "Validador de três delimitadores — programa completo",
+    "PASS",
+    "Invalida"
+  ],
+  [
+    "receita_51",
+    "Inserção condicional e descarte",
+    "PASS",
+    "30 15 10 20 \n4 2"
+  ],
+  [
+    "receita_52",
+    "Retirar primeiro, modificar e reinserir",
+    "PASS",
+    "20 30 20"
+  ],
+  [
+    "receita_53",
+    "Percorrer lista encadeada UPF — first e next",
+    "PASS",
+    "aa bb cc"
+  ],
+  [
+    "receita_54",
+    "Percorrer lista encadeada UPF ao contrário",
+    "PASS",
+    "cc bb aa"
+  ],
+  [
+    "receita_55",
+    "Buscar nodo UPF e testar nullptr",
+    "PASS",
+    "bb"
+  ],
+  [
+    "receita_56",
+    "Inserir antes e depois na lista UPF",
+    "PASS",
+    "Y aa bb X cc"
+  ],
+  [
+    "receita_57",
+    "Remover nodo específico da lista UPF",
+    "PASS",
+    "aa cc"
+  ],
+  [
+    "exercicio_01",
+    "Treino — gerenciamento de lista por comandos",
+    "PASS",
+    "50 30 10 20 10 \n50 30 20 \n20 30 50 \n50 30 20 \n3"
+  ],
+  [
+    "exercicio_02",
+    "Treino — máquina PUSH ADD SUB MUL PRINT SAIR",
+    "PASS",
+    "15\n45\n55"
+  ],
+  [
+    "exercicio_03",
+    "Treino — interpretador PUSH POP TOP SIZE PRINT",
+    "PASS",
+    "30\n3\n20 10 \n20\n2"
+  ],
+  [
+    "exercicio_04",
+    "Treino — processador de tarefas (queue)",
+    "PASS",
+    "Tarefas concluidas: 1\nTarefas reenfileiradas: 2\nTarefas pendentes: 2\nTempos restantes: 15 2"
+  ]
+]

@@ -1,0 +1,36 @@
+#include <iostream>
+#include <vector>
+#include <algorithm>
+
+using namespace std;
+
+struct aluno{
+    string nome;
+    char regiao;
+    float custo;
+};
+
+bool cmp(aluno const &a1, aluno const &a2){
+    return(a1.custo < a2.custo) ||
+           (a1.custo == a2.custo && a1.regiao < a2.regiao) ||
+            (a1.custo == a2.custo && a1.regiao == a2.regiao && a1.nome < a2.nome);
+}
+int main(){
+    int Q;
+    while(cin >> Q){ 
+        vector<aluno> vet(Q);
+        aluno aux;
+        for(int i=0; i<Q; i++){     
+            cin >> aux.nome >> aux.regiao >> aux.custo;
+            vet[i] = aux;
+            ///vet.push_back(aux);
+        }
+        //sort(vet,vet+Q,ordena)
+        sort(vet.begin(),vet.end(),cmp);
+        for(auto v: vet){  // range for
+            cout << v.nome << endl;
+        }
+    }
+
+    return 0;
+}

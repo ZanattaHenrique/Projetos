@@ -1,0 +1,61 @@
+receita_01.cpp — Percorrer vector — ordem normal
+receita_02.cpp — Percorrer vector — ordem reversa
+receita_03.cpp — Percorrer vector — range for
+receita_04.cpp — Somar e calcular média de vector
+receita_05.cpp — Buscar valor e impedir repetidos em vector
+receita_06.cpp — Máximo e mínimo de vector
+receita_07.cpp — Remover durante o percurso de vector
+receita_08.cpp — Percorrer lista — ordem normal
+receita_09.cpp — Percorrer lista — ordem reversa
+receita_10.cpp — Percorrer lista — range for
+receita_11.cpp — Somar e calcular média de lista
+receita_12.cpp — Buscar valor e impedir repetidos em lista
+receita_13.cpp — Máximo e mínimo de lista
+receita_14.cpp — Remover durante o percurso de lista
+receita_15.cpp — Percorrer fila — preservar original
+receita_16.cpp — Percorrer fila — consumir original
+receita_17.cpp — Soma e média de fila
+receita_18.cpp — Guardar e remover fila
+receita_19.cpp — Consultar tamanho e vazio de fila
+receita_20.cpp — Percorrer pilha — preservar original
+receita_21.cpp — Percorrer pilha — consumir original
+receita_22.cpp — Soma e média de pilha
+receita_23.cpp — Guardar e remover pilha
+receita_24.cpp — Consultar tamanho e vazio de pilha
+receita_25.cpp — Inserir no início — list.push_front
+receita_26.cpp — Inserir no final — list.push_back
+receita_27.cpp — Remover primeiro — list.pop_front
+receita_28.cpp — Remover último — list.pop_back
+receita_29.cpp — Remover pelo valor — list.remove
+receita_30.cpp — Ordenar lista crescente — list.sort
+receita_31.cpp — Ordenar lista decrescente — list.sort
+receita_32.cpp — Inverter lista — list.reverse
+receita_33.cpp — Quantidade e vazio — list.size / empty
+receita_34.cpp — Primeiro e último — list.front / back
+receita_35.cpp — Inserir antes de um valor — list.insert
+receita_36.cpp — Inserir depois de um valor — list.insert
+receita_37.cpp — Remover primeira ocorrência — list.erase
+receita_38.cpp — Remover por condição — list.remove_if
+receita_39.cpp — Acessar posição — list com iterador
+receita_40.cpp — Percorrer vector — por índice
+receita_41.cpp — Ordenar double sem perder decimais
+receita_42.cpp — Receber exatamente N números
+receita_43.cpp — Ler até zero ou negativo
+receita_44.cpp — Ler notas válidas — zero também conta
+receita_45.cpp — Interpretar comandos e argumentos
+receita_46.cpp — Contar e mostrar — size ou contador
+receita_47.cpp — Percentual de aprovação sem divisão inteira
+receita_48.cpp — PRINT só o topo versus PRINT toda a pilha
+receita_49.cpp — Validador de parênteses — programa completo
+receita_50.cpp — Validador de três delimitadores — programa completo
+receita_51.cpp — Inserção condicional e descarte
+receita_52.cpp — Retirar primeiro, modificar e reinserir
+receita_53.cpp — Percorrer lista encadeada UPF — first e next
+receita_54.cpp — Percorrer lista encadeada UPF ao contrário
+receita_55.cpp — Buscar nodo UPF e testar nullptr
+receita_56.cpp — Inserir antes e depois na lista UPF
+receita_57.cpp — Remover nodo específico da lista UPF
+exercicio_01.cpp — Treino — gerenciamento de lista por comandos
+exercicio_02.cpp — Treino — máquina PUSH ADD SUB MUL PRINT SAIR
+exercicio_03.cpp — Treino — interpretador PUSH POP TOP SIZE PRINT
+exercicio_04.cpp — Treino — processador de tarefas (queue)

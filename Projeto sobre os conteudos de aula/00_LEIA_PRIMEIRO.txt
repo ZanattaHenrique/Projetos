@@ -1,0 +1,1 @@
+Abra 00_ABRIR_Central_CPP_V2.html no Chrome ou Edge. Não exige internet ou instalação. Consulte a autorização do professor para material digital. O HTML não é compilador C++; teste os programas no VS Code. Os enunciados da outra turma foram reconstruídos a partir dos códigos. A busca é local, por palavras e sinônimos.

@@ -1,0 +1,48 @@
+#include <iostream>
+#include <vector>
+#include <string>
+#include <algorithm>
+
+using namespace std;
+
+struct Camiseta {
+    string nome;
+    string cor;
+    char tamanho;
+};
+
+
+bool compararCamisetas(const Camiseta& a, const Camiseta& b) {
+    return (a.cor < b.cor) ||
+           (a.cor == b.cor && a.tamanho > b.tamanho) ||
+           (a.cor == b.cor && a.tamanho == b.tamanho && a.nome < b.nome);
+}
+
+int main() {
+    int n;
+    bool primeiroCaso = true;
+
+    while (cin >> n && n != 0) {
+        cin.ignore();
+        vector<Camiseta> camisetas(n);
+
+        for (int i = 0; i < n; ++i) {
+            getline(cin, camisetas[i].nome);
+            cin >> camisetas[i].cor >> camisetas[i].tamanho;
+            cin.ignore();
+        }
+
+        sort(camisetas.begin(), camisetas.end(), compararCamisetas);
+
+        if (!primeiroCaso) {
+            cout << "\n";
+        }
+        primeiroCaso = false;
+
+        for (const auto& c : camisetas) {
+            cout << c.cor << " " << c.tamanho << " " << c.nome << "\n";
+        }
+    }
+
+    return 0;
+}

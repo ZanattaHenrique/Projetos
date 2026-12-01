@@ -1,0 +1,8 @@
+PROVA DE ESTRUTURA DE DADOS I — 30/11/2026
+
+01_Guia_Estrutura_de_Dados.pdf: guia de consulta com sumário por página.
+02_Codigos_revisados: programas do guia em C++, biblioteca UPF revisada, testes originais e adicionais, relatório de validação. Compile cada programa separadamente.
+03_Material_UPF: todo o RAR enviado, arquivos extraídos inclusive dos ZIP/RAR internos. Arquivos originais mantidos sem alterações.
+04_Outra_turma_e_desafios: os dois CPP recebidos e os dois prints do desafio find.
+
+Enunciados da outra turma reconstruídos com base nas resoluções, não oficiais. Códigos de estudo foram testados em C++17; ajuste a saída aos requisitos reais.

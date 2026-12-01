@@ -1,0 +1,14 @@
+01_espelho_list.cpp — compilado e saída principal conferida
+02_espelho_stack.cpp — compilado e saída principal conferida
+03_simulado_vendas.cpp — compilado e saída principal conferida
+04_simulado_fila.cpp — compilado e saída principal conferida
+05_upf_completa_teste.cpp — compilado e saída principal conferida
+01_espelho_list.cpp — 0 → Media global: N/A
+01_espelho_list.cpp — 1000 0 → Iniciantes: N/A
+02_espelho_stack.cpp — 0 → Quantidade: 0
+02_espelho_stack.cpp — 30 20 0 → Pesos: 50
+03_simulado_vendas.cpp — 100 200 600 0 → Media especiais: 600.00
+03_simulado_vendas.cpp — 250.10 250.90 0 → Comuns: 250.90 250.10
+03_simulado_vendas.cpp — 0 → Percentual de especiais: N/A
+04_simulado_fila.cpp — 70 80 0 → Descartadas: 2
+04_simulado_fila.cpp — 30 30 0 → Pesos: 60
